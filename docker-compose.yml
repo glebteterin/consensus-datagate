@@ -1,15 +1,11 @@
 services:
   pr-approver:
-    build:
-      context: .
-      args:
-        AGENT: pr-approver
-    image: consensus-datagate/pr-approver
+    image: ghcr.io/glebteterin/pr-approver:latest
     restart: unless-stopped
     env_file: .env
     volumes:
       # Mount your criteria list to the path CRITERIA_FILE points at (default /app/criteria.json).
-      - ./criteria.json:/app/criteria.json:ro
+      - ./data/criteria.json:/data/criteria.json:ro
 
   jira-bot:
     build:
