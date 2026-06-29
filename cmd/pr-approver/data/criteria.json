@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Public API",
+    "description": "Changes in 'datagate-inc/public-api' project",
+    "approve": false
+  },
+  {
+    "name": "Sergi",
+    "description": "Changes made by Sergi Semeritsky",
+    "approve": true
+  },
+  {
+    "name": "Me",
+    "description": "Changes made by Gleb Teterin",
+    "approve": true,
+    "altToken": true
+  },
+  {
+    "name": "Solution",
+    "description": "New docker image tag in the solution project",
+    "approve": true
+  },
+  {
+    "name": "Go",
+    "description": "Changes in 'datagate-inc/go'",
+    "approve": true
+  },
+  {
+    "name": "Reseller Portal",
+    "description": "Changes in 'reseller-portal'",
+    "approve": false
+  },
+  {
+    "name": "ECP",
+    "description": "Changes in 'end-customer-portal'",
+    "approve": false
+  },
+  {
+    "name": "Internal API Client",
+    "description": "Changes in 'go-internal-api-client-v2'",
+    "approve": true
+  },
+  {
+    "name": "Internal API",
+    "description": "Changes in datagate-inc/internal-api",
+    "approve": true
+  },
+  {
+    "name": "IPND stuff",
+    "description": "Everything related to IPND",
+    "approve": true
+  },
+  {
+    "name": "QBD",
+    "description": "Changes in 'quickbooks-desktop'",
+    "approve": true
+  }
+]

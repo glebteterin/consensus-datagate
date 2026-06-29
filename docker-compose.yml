@@ -1,0 +1,22 @@
+services:
+  pr-approver:
+    build:
+      context: .
+      args:
+        AGENT: pr-approver
+    image: consensus-datagate/pr-approver
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      # Mount your criteria list to the path CRITERIA_FILE points at (default /app/criteria.json).
+      - ./criteria.json:/app/criteria.json:ro
+
+  jira-bot:
+    build:
+      context: .
+      args:
+        AGENT: jira-bot
+    image: consensus-datagate/jira-bot
+    restart: unless-stopped
+    # Uses its own env file so the two agents' settings stay separate.
+    env_file: .env.jira-bot

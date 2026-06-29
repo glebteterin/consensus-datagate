@@ -1,0 +1,28 @@
+[
+  {
+    "name": "docs-only",
+    "description": "All changed files are documentation: Markdown, text, or files under a docs/ directory. No source code, config, or build files are modified.",
+    "approve": true
+  },
+  {
+    "name": "dependency-bump",
+    "description": "The PR only updates dependency versions in lockfiles or manifests (e.g. go.mod/go.sum, package-lock.json), typically from an automated bot like Dependabot, with no source changes.",
+    "approve": true
+  },
+  {
+    "name": "authored-by-release-bot",
+    "description": "The PR was opened by the automated release bot account 'release-bot'.",
+    "approve": true,
+    "altToken": true
+  },
+  {
+    "name": "touches-ci-or-release",
+    "description": "Modifies CI/CD pipelines, GitHub Actions workflows, Dockerfiles, deployment manifests, or release/publish configuration.",
+    "approve": false
+  },
+  {
+    "name": "touches-secrets-or-auth",
+    "description": "Adds, removes, or changes anything related to authentication, authorization, credentials, secrets, tokens, or security policy.",
+    "approve": false
+  }
+]
